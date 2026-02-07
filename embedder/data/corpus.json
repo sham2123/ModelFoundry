@@ -1,0 +1,457 @@
+[
+  {
+    "title": "Machine Learning",
+    "body": "Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data, learn from it, and make predictions or decisions. The field has grown significantly with advances in computing power and data availability.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["AI", "ML", "algorithms"]}
+  },
+  {
+    "title": "Neural Networks",
+    "body": "Artificial neural networks are computing systems inspired by biological neural networks in animal brains. They consist of interconnected nodes or neurons that process information using connectionist approaches. Deep neural networks have multiple layers between input and output, enabling complex pattern recognition.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["AI", "deep_learning", "neurons"]}
+  },
+  {
+    "title": "Natural Language Processing",
+    "body": "Natural language processing (NLP) is a field of computer science and artificial intelligence concerned with interactions between computers and human language. It involves programming computers to process and analyze large amounts of natural language data. Applications include translation, sentiment analysis, and chatbots.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["NLP", "AI", "linguistics"]}
+  },
+  {
+    "title": "Transformer Architecture",
+    "body": "The Transformer is a deep learning architecture introduced in the 2017 paper 'Attention Is All You Need'. It uses self-attention mechanisms to process sequential data without recurrence. Transformers have become the foundation for large language models like GPT and BERT, revolutionizing NLP tasks.",
+    "metadata": {"category": "computer_science", "source": "arxiv", "tags": ["transformers", "attention", "deep_learning"]}
+  },
+  {
+    "title": "Photosynthesis",
+    "body": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in glucose. It occurs primarily in chloroplasts and involves capturing carbon dioxide and water to produce sugars and oxygen. This process is fundamental to life on Earth.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["plants", "energy", "biology"]}
+  },
+  {
+    "title": "Quantum Computing",
+    "body": "Quantum computing harnesses quantum mechanical phenomena such as superposition and entanglement to process information. Unlike classical bits, quantum bits or qubits can exist in multiple states simultaneously. This enables quantum computers to solve certain problems exponentially faster than classical computers.",
+    "metadata": {"category": "physics", "source": "wikipedia", "tags": ["quantum", "computing", "physics"]}
+  },
+  {
+    "title": "Climate Change",
+    "body": "Climate change refers to long-term shifts in global temperatures and weather patterns. While natural factors contribute, human activities, particularly burning fossil fuels, have been the main driver since the 1800s. Effects include rising sea levels, extreme weather events, and ecosystem disruption.",
+    "metadata": {"category": "environment", "source": "wikipedia", "tags": ["climate", "environment", "global_warming"]}
+  },
+  {
+    "title": "DNA and Genetics",
+    "body": "Deoxyribonucleic acid (DNA) is a molecule that carries genetic instructions for the development and functioning of living organisms. It consists of two strands forming a double helix structure. Genes are segments of DNA that code for proteins, determining inherited characteristics.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["DNA", "genetics", "biology"]}
+  },
+  {
+    "title": "Black Holes",
+    "body": "Black holes are regions of spacetime where gravity is so strong that nothing, not even light, can escape. They form when massive stars collapse at the end of their life cycle. The boundary around a black hole is called the event horizon, beyond which escape is impossible.",
+    "metadata": {"category": "physics", "source": "wikipedia", "tags": ["astronomy", "physics", "space"]}
+  },
+  {
+    "title": "The French Revolution",
+    "body": "The French Revolution was a period of radical political and societal change in France from 1789 to 1799. It began with the Estates General and ended with Napoleon Bonaparte's coup. Key events include the storming of the Bastille and the Declaration of the Rights of Man.",
+    "metadata": {"category": "history", "source": "wikipedia", "tags": ["history", "France", "revolution"]}
+  },
+  {
+    "title": "Cryptocurrency and Blockchain",
+    "body": "Cryptocurrency is a digital currency that uses cryptography for security and operates on decentralized networks based on blockchain technology. Bitcoin, created in 2009, was the first cryptocurrency. Blockchain is a distributed ledger that records all transactions across a network of computers.",
+    "metadata": {"category": "technology", "source": "wikipedia", "tags": ["crypto", "blockchain", "finance"]}
+  },
+  {
+    "title": "The Human Brain",
+    "body": "The human brain is the central organ of the nervous system, consisting of approximately 86 billion neurons. It controls most body activities, processes sensory information, and is responsible for cognition, memory, and emotions. The brain is divided into regions with specialized functions.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["neuroscience", "brain", "biology"]}
+  },
+  {
+    "title": "Relativity Theory",
+    "body": "Einstein's theory of relativity consists of special relativity (1905) and general relativity (1915). Special relativity established that the speed of light is constant and introduced mass-energy equivalence (E=mc²). General relativity describes gravity as the curvature of spacetime caused by mass.",
+    "metadata": {"category": "physics", "source": "wikipedia", "tags": ["physics", "Einstein", "relativity"]}
+  },
+  {
+    "title": "Evolution by Natural Selection",
+    "body": "Evolution by natural selection is the process by which organisms with favorable traits are more likely to reproduce and pass those traits to offspring. Charles Darwin and Alfred Russel Wallace independently developed this theory. It explains the diversity of life and adaptation to environments.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["evolution", "Darwin", "biology"]}
+  },
+  {
+    "title": "Renaissance Art",
+    "body": "The Renaissance was a cultural movement spanning the 14th to 17th century, originating in Italy. It marked a revival of classical learning and art. Notable artists include Leonardo da Vinci, Michelangelo, and Raphael. Techniques like perspective and chiaroscuro were developed during this period.",
+    "metadata": {"category": "art", "source": "wikipedia", "tags": ["art", "history", "culture"]}
+  },
+  {
+    "title": "Antibiotics and Bacterial Resistance",
+    "body": "Antibiotics are medications that kill or inhibit bacterial growth. Alexander Fleming discovered penicillin in 1928, revolutionizing medicine. However, overuse has led to antibiotic resistance, where bacteria evolve to survive these drugs, creating dangerous superbugs.",
+    "metadata": {"category": "medicine", "source": "wikipedia", "tags": ["medicine", "bacteria", "health"]}
+  },
+  {
+    "title": "Solar System",
+    "body": "The solar system consists of the Sun and objects bound by its gravity, including eight planets, dwarf planets, moons, asteroids, and comets. The inner planets are rocky (Mercury, Venus, Earth, Mars), while outer planets are gas giants (Jupiter, Saturn) and ice giants (Uranus, Neptune).",
+    "metadata": {"category": "astronomy", "source": "wikipedia", "tags": ["space", "planets", "astronomy"]}
+  },
+  {
+    "title": "Calculus",
+    "body": "Calculus is a branch of mathematics focused on rates of change (differential calculus) and accumulation of quantities (integral calculus). Developed independently by Newton and Leibniz in the 17th century, it's fundamental to physics, engineering, economics, and many other fields.",
+    "metadata": {"category": "mathematics", "source": "wikipedia", "tags": ["math", "calculus", "analysis"]}
+  },
+  {
+    "title": "World War II",
+    "body": "World War II (1939-1945) was a global conflict involving most of the world's nations. It began with Nazi Germany's invasion of Poland and ended with the Allied victory. Key events include the Holocaust, D-Day, and the atomic bombings of Hiroshima and Nagasaki.",
+    "metadata": {"category": "history", "source": "wikipedia", "tags": ["history", "war", "20th_century"]}
+  },
+  {
+    "title": "Vaccines and Immunization",
+    "body": "Vaccines are biological preparations that provide immunity to diseases by stimulating the immune system. Edward Jenner developed the first vaccine for smallpox in 1796. Vaccination has eradicated smallpox and greatly reduced diseases like polio, measles, and COVID-19.",
+    "metadata": {"category": "medicine", "source": "wikipedia", "tags": ["medicine", "vaccines", "health"]}
+  },
+  {
+    "title": "Economic Systems",
+    "body": "Economic systems determine how societies allocate resources, produce goods, and distribute wealth. Major types include capitalism (market-based), socialism (government ownership), and mixed economies. Each system has different approaches to private property, pricing, and economic planning.",
+    "metadata": {"category": "economics", "source": "wikipedia", "tags": ["economics", "capitalism", "socialism"]}
+  },
+  {
+    "title": "The Internet",
+    "body": "The Internet is a global network of interconnected computers that communicate using standardized protocols. It originated from ARPANET in the 1960s. The World Wide Web, invented by Tim Berners-Lee in 1989, made the Internet accessible to the public, transforming communication and commerce.",
+    "metadata": {"category": "technology", "source": "wikipedia", "tags": ["internet", "technology", "web"]}
+  },
+  {
+    "title": "Plate Tectonics",
+    "body": "Plate tectonics is the theory that Earth's outer shell is divided into large plates that move, float, and sometimes fracture. These movements cause earthquakes, volcanic activity, and mountain formation. Continental drift, proposed by Alfred Wegener, is explained by plate tectonics.",
+    "metadata": {"category": "geology", "source": "wikipedia", "tags": ["geology", "earth", "science"]}
+  },
+  {
+    "title": "Psychology and Behavior",
+    "body": "Psychology is the scientific study of mind and behavior. It encompasses conscious and unconscious phenomena, including feelings and thoughts. Major approaches include cognitive, behavioral, psychoanalytic, and humanistic psychology. Applications range from therapy to organizational behavior.",
+    "metadata": {"category": "psychology", "source": "wikipedia", "tags": ["psychology", "behavior", "mind"]}
+  },
+  {
+    "title": "Renewable Energy",
+    "body": "Renewable energy comes from sources that naturally replenish, including solar, wind, hydro, geothermal, and biomass. Unlike fossil fuels, renewables produce minimal greenhouse gases. Solar and wind power have seen rapid growth due to technological advances and decreasing costs.",
+    "metadata": {"category": "energy", "source": "wikipedia", "tags": ["energy", "environment", "sustainability"]}
+  },
+  {
+    "title": "Ancient Rome",
+    "body": "Ancient Rome was a civilization centered on the city of Rome, spanning from the 8th century BC to the 5th century AD. It evolved from a kingdom to a republic to an empire. Roman contributions include law, engineering (aqueducts, roads), architecture, and Latin language.",
+    "metadata": {"category": "history", "source": "wikipedia", "tags": ["history", "Rome", "ancient"]}
+  },
+  {
+    "title": "Protein Structure",
+    "body": "Proteins are large biomolecules consisting of amino acid chains. Their structure includes primary (sequence), secondary (local folding), tertiary (3D shape), and quaternary (multiple chains) levels. Protein folding is crucial for function, and misfolding causes diseases like Alzheimer's.",
+    "metadata": {"category": "biochemistry", "source": "wikipedia", "tags": ["biology", "proteins", "biochemistry"]}
+  },
+  {
+    "title": "Computer Vision",
+    "body": "Computer vision is a field of artificial intelligence that enables computers to interpret and understand visual information from the world. Applications include facial recognition, autonomous vehicles, medical image analysis, and augmented reality. Deep learning has dramatically improved accuracy.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["AI", "vision", "deep_learning"]}
+  },
+  {
+    "title": "Philosophy of Mind",
+    "body": "Philosophy of mind examines the nature of consciousness, mental events, and their relationship to the physical brain. Key problems include the mind-body problem, the nature of qualia (subjective experience), and whether machines can have minds. Dualism and physicalism are major positions.",
+    "metadata": {"category": "philosophy", "source": "wikipedia", "tags": ["philosophy", "consciousness", "mind"]}
+  },
+  {
+    "title": "Ocean Ecosystems",
+    "body": "Ocean ecosystems cover over 70% of Earth's surface and contain diverse life forms from microscopic plankton to blue whales. Marine environments include coral reefs, deep sea vents, and open ocean zones. Oceans regulate climate, produce oxygen, and support global food supplies.",
+    "metadata": {"category": "ecology", "source": "wikipedia", "tags": ["ocean", "ecology", "marine"]}
+  },
+  {
+    "title": "Graph Theory",
+    "body": "Graph theory is the mathematical study of graphs—structures consisting of vertices (nodes) connected by edges. It has applications in computer networks, social networks, transportation, and biology. Key concepts include paths, cycles, trees, and graph coloring.",
+    "metadata": {"category": "mathematics", "source": "wikipedia", "tags": ["math", "graphs", "algorithms"]}
+  },
+  {
+    "title": "The Cold War",
+    "body": "The Cold War (1947-1991) was a geopolitical tension between the United States and Soviet Union and their respective allies. Though no direct military conflict occurred, it featured proxy wars, nuclear arms race, space race, and ideological competition between capitalism and communism.",
+    "metadata": {"category": "history", "source": "wikipedia", "tags": ["history", "politics", "20th_century"]}
+  },
+  {
+    "title": "Stem Cells",
+    "body": "Stem cells are undifferentiated cells capable of developing into specialized cell types. Embryonic stem cells can become any cell type (pluripotent), while adult stem cells are more limited. Stem cell research offers potential treatments for diseases like Parkinson's and diabetes.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["biology", "medicine", "cells"]}
+  },
+  {
+    "title": "Cryptography",
+    "body": "Cryptography is the practice of secure communication in the presence of adversaries. It involves encryption (converting plaintext to ciphertext) and decryption. Modern cryptography includes symmetric key algorithms (AES), public key cryptography (RSA), and cryptographic hash functions.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["security", "encryption", "math"]}
+  },
+  {
+    "title": "Democratic Governance",
+    "body": "Democracy is a system of government where citizens exercise power directly or through elected representatives. Key principles include rule of law, separation of powers, civil liberties, and free elections. Various forms exist including direct democracy, representative democracy, and constitutional democracy.",
+    "metadata": {"category": "politics", "source": "wikipedia", "tags": ["politics", "democracy", "government"]}
+  },
+  {
+    "title": "Periodic Table",
+    "body": "The periodic table organizes chemical elements by atomic number and electron configuration. Dmitri Mendeleev published the first widely recognized version in 1869. Elements in the same group share similar properties. The table is fundamental to chemistry and predicts element behavior.",
+    "metadata": {"category": "chemistry", "source": "wikipedia", "tags": ["chemistry", "elements", "science"]}
+  },
+  {
+    "title": "Music Theory",
+    "body": "Music theory is the study of the practices and possibilities of music. It includes understanding rhythm, melody, harmony, scales, and form. Western music theory uses notation, key signatures, and chord progressions. Different cultures have developed distinct theoretical frameworks.",
+    "metadata": {"category": "music", "source": "wikipedia", "tags": ["music", "art", "theory"]}
+  },
+  {
+    "title": "Thermodynamics",
+    "body": "Thermodynamics is the branch of physics dealing with heat, work, and energy transfer. The four laws describe energy conservation, entropy increase, and absolute zero. Applications include engines, refrigeration, and understanding chemical reactions and biological systems.",
+    "metadata": {"category": "physics", "source": "wikipedia", "tags": ["physics", "energy", "heat"]}
+  },
+  {
+    "title": "Human Rights",
+    "body": "Human rights are fundamental rights and freedoms to which all people are entitled. The Universal Declaration of Human Rights (1948) outlines civil, political, economic, social, and cultural rights. These include rights to life, liberty, education, and freedom from torture and discrimination.",
+    "metadata": {"category": "law", "source": "wikipedia", "tags": ["rights", "law", "ethics"]}
+  },
+  {
+    "title": "Artificial General Intelligence",
+    "body": "Artificial General Intelligence (AGI) refers to AI systems that can perform any intellectual task that a human can do. Unlike narrow AI designed for specific tasks, AGI would have general cognitive abilities. AGI remains a goal of AI research with significant technical and ethical challenges.",
+    "metadata": {"category": "computer_science", "source": "arxiv", "tags": ["AI", "AGI", "future"]}
+  },
+  {
+    "title": "Sleep and Dreams",
+    "body": "Sleep is a naturally recurring state of reduced consciousness and sensory activity. It consists of REM (rapid eye movement) and non-REM stages. Sleep is essential for memory consolidation, physical restoration, and mental health. Dreams occur primarily during REM sleep.",
+    "metadata": {"category": "neuroscience", "source": "wikipedia", "tags": ["sleep", "brain", "health"]}
+  },
+  {
+    "title": "Supply Chain Management",
+    "body": "Supply chain management involves the coordination of production, shipment, and distribution of products. It encompasses sourcing, manufacturing, logistics, and delivery. Modern supply chains use technology for tracking, forecasting, and optimization. Global supply chains face challenges from disruptions and sustainability concerns.",
+    "metadata": {"category": "business", "source": "wikipedia", "tags": ["business", "logistics", "operations"]}
+  },
+  {
+    "title": "Impressionist Art",
+    "body": "Impressionism was a 19th-century art movement originating in Paris, characterized by visible brushstrokes, ordinary subjects, and emphasis on light. Key artists include Claude Monet, Pierre-Auguste Renoir, and Edgar Degas. The movement influenced post-impressionism and modern art.",
+    "metadata": {"category": "art", "source": "wikipedia", "tags": ["art", "painting", "history"]}
+  },
+  {
+    "title": "Microbiome",
+    "body": "The microbiome refers to the trillions of microorganisms living in and on the human body, primarily in the gut. These bacteria, viruses, and fungi influence digestion, immunity, and even mental health. Research shows connections between microbiome composition and various diseases.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["biology", "health", "bacteria"]}
+  },
+  {
+    "title": "Space Exploration",
+    "body": "Space exploration is the investigation of outer space using astronomy and space technology. Key milestones include Sputnik (1957), Apollo moon landing (1969), and Mars rovers. Current efforts focus on the International Space Station, Mars missions, and commercial spaceflight.",
+    "metadata": {"category": "space", "source": "wikipedia", "tags": ["space", "NASA", "exploration"]}
+  },
+  {
+    "title": "Game Theory",
+    "body": "Game theory is the study of mathematical models of strategic interaction among rational decision-makers. Developed by John von Neumann and John Nash, it applies to economics, political science, and evolutionary biology. Key concepts include Nash equilibrium, prisoner's dilemma, and zero-sum games.",
+    "metadata": {"category": "mathematics", "source": "wikipedia", "tags": ["math", "economics", "strategy"]}
+  },
+  {
+    "title": "Industrial Revolution",
+    "body": "The Industrial Revolution (1760-1840) was a period of major industrialization that transformed agrarian societies into industrial ones. Beginning in Britain, it introduced mechanized manufacturing, steam power, and factory systems. It fundamentally changed economics, society, and daily life.",
+    "metadata": {"category": "history", "source": "wikipedia", "tags": ["history", "industry", "technology"]}
+  },
+  {
+    "title": "Neurotransmitters",
+    "body": "Neurotransmitters are chemical messengers that transmit signals across synapses between neurons. Major types include dopamine (reward, motivation), serotonin (mood), and acetylcholine (muscle movement). Imbalances in neurotransmitters are linked to conditions like depression, Parkinson's, and schizophrenia.",
+    "metadata": {"category": "neuroscience", "source": "wikipedia", "tags": ["brain", "chemistry", "biology"]}
+  },
+  {
+    "title": "Data Structures",
+    "body": "Data structures are ways of organizing and storing data for efficient access and modification. Common structures include arrays, linked lists, trees, graphs, hash tables, and heaps. Choosing appropriate data structures is fundamental to algorithm efficiency and software design.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["programming", "algorithms", "CS"]}
+  },
+  {
+    "title": "Constitutional Law",
+    "body": "Constitutional law deals with the interpretation and implementation of a country's constitution. It defines government structure, powers, and individual rights. Landmark cases establish precedents for issues like free speech, due process, and equal protection under the law.",
+    "metadata": {"category": "law", "source": "wikipedia", "tags": ["law", "constitution", "government"]}
+  },
+  {
+    "title": "Endangered Species",
+    "body": "Endangered species are organisms facing a high risk of extinction. Causes include habitat destruction, climate change, poaching, and invasive species. Conservation efforts involve protected areas, breeding programs, and international agreements like CITES to regulate wildlife trade.",
+    "metadata": {"category": "ecology", "source": "wikipedia", "tags": ["environment", "animals", "conservation"]}
+  },
+  {
+    "title": "Literary Movements",
+    "body": "Literary movements are categories of literature that share common themes, styles, or philosophies. Major movements include Romanticism (emotion, nature), Realism (everyday life), Modernism (experimentation), and Postmodernism (irony, fragmentation). Each reflects cultural and historical contexts.",
+    "metadata": {"category": "literature", "source": "wikipedia", "tags": ["literature", "writing", "culture"]}
+  },
+  {
+    "title": "Probability Theory",
+    "body": "Probability theory is the mathematical study of random phenomena. It provides the foundation for statistics and machine learning. Key concepts include probability distributions, expected value, variance, and Bayes' theorem. Applications range from gambling to quantum mechanics.",
+    "metadata": {"category": "mathematics", "source": "wikipedia", "tags": ["math", "statistics", "probability"]}
+  },
+  {
+    "title": "Immune System",
+    "body": "The immune system is a complex network of cells, tissues, and organs that defends the body against pathogens. It includes innate immunity (immediate, non-specific) and adaptive immunity (specific, memory-based). White blood cells, antibodies, and the lymphatic system are key components.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["biology", "health", "immunity"]}
+  },
+  {
+    "title": "Urban Planning",
+    "body": "Urban planning is the technical and political process of designing and organizing urban spaces. It addresses land use, transportation, housing, infrastructure, and public spaces. Sustainable urban planning emphasizes walkability, green spaces, and reducing environmental impact.",
+    "metadata": {"category": "urban_studies", "source": "wikipedia", "tags": ["cities", "planning", "architecture"]}
+  },
+  {
+    "title": "Reinforcement Learning",
+    "body": "Reinforcement learning is a type of machine learning where agents learn to make decisions by interacting with an environment. The agent receives rewards or penalties and learns to maximize cumulative reward. Applications include game playing, robotics, and autonomous systems.",
+    "metadata": {"category": "computer_science", "source": "arxiv", "tags": ["AI", "ML", "algorithms"]}
+  },
+  {
+    "title": "Ancient Egypt",
+    "body": "Ancient Egypt was a civilization in northeastern Africa, lasting from 3100 BC to 30 BC. Known for pyramids, pharaohs, and hieroglyphics, it made advances in architecture, medicine, and astronomy. The Nile River was central to Egyptian agriculture and society.",
+    "metadata": {"category": "history", "source": "wikipedia", "tags": ["history", "Egypt", "ancient"]}
+  },
+  {
+    "title": "Electromagnetic Spectrum",
+    "body": "The electromagnetic spectrum encompasses all types of electromagnetic radiation, from radio waves to gamma rays. It includes radio, microwave, infrared, visible light, ultraviolet, X-rays, and gamma rays. Different wavelengths have various applications in communication, medicine, and science.",
+    "metadata": {"category": "physics", "source": "wikipedia", "tags": ["physics", "waves", "light"]}
+  },
+  {
+    "title": "Social Media",
+    "body": "Social media refers to interactive platforms that enable users to create and share content. Major platforms include Facebook, Twitter, Instagram, and TikTok. Social media has transformed communication, marketing, and news consumption while raising concerns about privacy and misinformation.",
+    "metadata": {"category": "technology", "source": "wikipedia", "tags": ["technology", "internet", "communication"]}
+  },
+  {
+    "title": "Organic Chemistry",
+    "body": "Organic chemistry is the study of carbon-containing compounds and their reactions. It includes hydrocarbons, alcohols, acids, and biomolecules. Understanding organic chemistry is essential for pharmaceuticals, materials science, and biochemistry. Key concepts include functional groups and reaction mechanisms.",
+    "metadata": {"category": "chemistry", "source": "wikipedia", "tags": ["chemistry", "carbon", "molecules"]}
+  },
+  {
+    "title": "Existentialism",
+    "body": "Existentialism is a philosophical movement emphasizing individual existence, freedom, and choice. Key figures include Jean-Paul Sartre, Albert Camus, and Simone de Beauvoir. Central themes include authenticity, absurdity, and the creation of personal meaning in a seemingly meaningless universe.",
+    "metadata": {"category": "philosophy", "source": "wikipedia", "tags": ["philosophy", "existence", "freedom"]}
+  },
+  {
+    "title": "Biodiversity",
+    "body": "Biodiversity refers to the variety of life on Earth at genetic, species, and ecosystem levels. It provides ecosystem services including food, medicine, and climate regulation. Biodiversity loss due to human activities threatens ecological stability and human well-being.",
+    "metadata": {"category": "ecology", "source": "wikipedia", "tags": ["biology", "environment", "ecology"]}
+  },
+  {
+    "title": "Financial Markets",
+    "body": "Financial markets are venues where buyers and sellers trade assets like stocks, bonds, currencies, and derivatives. They facilitate capital allocation, price discovery, and risk transfer. Major markets include stock exchanges, bond markets, and foreign exchange markets.",
+    "metadata": {"category": "finance", "source": "wikipedia", "tags": ["finance", "economics", "investing"]}
+  },
+  {
+    "title": "Nuclear Energy",
+    "body": "Nuclear energy is generated through nuclear fission, where atomic nuclei split to release energy. It provides carbon-free electricity but raises concerns about safety, waste disposal, and proliferation. Nuclear fusion, still experimental, could provide abundant clean energy in the future.",
+    "metadata": {"category": "energy", "source": "wikipedia", "tags": ["energy", "nuclear", "physics"]}
+  },
+  {
+    "title": "Cognitive Biases",
+    "body": "Cognitive biases are systematic patterns of deviation from rational judgment. They include confirmation bias, anchoring, availability heuristic, and the Dunning-Kruger effect. Understanding these biases is crucial for improving decision-making in personal, professional, and policy contexts.",
+    "metadata": {"category": "psychology", "source": "wikipedia", "tags": ["psychology", "thinking", "bias"]}
+  },
+  {
+    "title": "API Design",
+    "body": "API (Application Programming Interface) design involves creating interfaces that allow software components to communicate. Good API design emphasizes consistency, simplicity, and discoverability. REST, GraphQL, and gRPC are common architectural styles for web APIs.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["programming", "web", "software"]}
+  },
+  {
+    "title": "Ancient Greece",
+    "body": "Ancient Greece (800 BC - 600 AD) was a civilization that made foundational contributions to philosophy, democracy, art, and science. Key city-states included Athens and Sparta. Greek philosophers like Socrates, Plato, and Aristotle shaped Western thought for millennia.",
+    "metadata": {"category": "history", "source": "wikipedia", "tags": ["history", "Greece", "philosophy"]}
+  },
+  {
+    "title": "Cloud Computing",
+    "body": "Cloud computing delivers computing services—servers, storage, databases, networking, software—over the internet. Service models include IaaS, PaaS, and SaaS. Major providers are AWS, Microsoft Azure, and Google Cloud. Benefits include scalability, flexibility, and reduced infrastructure costs.",
+    "metadata": {"category": "technology", "source": "wikipedia", "tags": ["cloud", "computing", "technology"]}
+  },
+  {
+    "title": "Viruses and Virology",
+    "body": "Viruses are microscopic infectious agents that replicate inside living cells. They consist of genetic material (DNA or RNA) enclosed in a protein coat. Viruses cause diseases from common cold to COVID-19. Antiviral drugs and vaccines are primary treatments and prevention methods.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["biology", "medicine", "viruses"]}
+  },
+  {
+    "title": "Monetary Policy",
+    "body": "Monetary policy involves central bank actions to control money supply and interest rates. Tools include open market operations, reserve requirements, and discount rates. Goals include price stability, full employment, and economic growth. The Federal Reserve manages US monetary policy.",
+    "metadata": {"category": "economics", "source": "wikipedia", "tags": ["economics", "policy", "banking"]}
+  },
+  {
+    "title": "Distributed Systems",
+    "body": "Distributed systems are networked computers that coordinate to appear as a single coherent system. Challenges include consensus, fault tolerance, and consistency. Key concepts include CAP theorem, eventual consistency, and distributed databases. Examples include DNS, blockchain, and cloud infrastructure.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["programming", "distributed", "systems"]}
+  },
+  {
+    "title": "Renaissance Philosophy",
+    "body": "Renaissance philosophy emerged in 14th-17th century Europe, reviving classical Greek and Roman thought. It emphasized humanism, individual potential, and secular values. Key figures include Niccolò Machiavelli, Erasmus, and Thomas More. It laid groundwork for the Scientific Revolution.",
+    "metadata": {"category": "philosophy", "source": "wikipedia", "tags": ["philosophy", "history", "renaissance"]}
+  },
+  {
+    "title": "Nutrition Science",
+    "body": "Nutrition science studies how food affects health and disease. It examines macronutrients (carbohydrates, proteins, fats), micronutrients (vitamins, minerals), and their roles in body function. Research informs dietary guidelines and addresses issues like obesity and malnutrition.",
+    "metadata": {"category": "health", "source": "wikipedia", "tags": ["health", "nutrition", "food"]}
+  },
+  {
+    "title": "Agile Software Development",
+    "body": "Agile is a software development methodology emphasizing iterative development, collaboration, and flexibility. It emerged from the 2001 Agile Manifesto. Practices include Scrum, Kanban, and pair programming. Agile contrasts with waterfall methods by embracing change and continuous delivery.",
+    "metadata": {"category": "software_engineering", "source": "wikipedia", "tags": ["programming", "agile", "methodology"]}
+  },
+  {
+    "title": "Cell Biology",
+    "body": "Cell biology studies the structure and function of cells, the basic units of life. Key topics include cell membranes, organelles (nucleus, mitochondria), cell division, and cell signaling. Understanding cellular processes is fundamental to medicine and biotechnology.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["biology", "cells", "life"]}
+  },
+  {
+    "title": "Jazz Music",
+    "body": "Jazz is a music genre originating in the African American communities of New Orleans in the late 19th century. It features improvisation, syncopation, and swing rhythm. Key figures include Louis Armstrong, Duke Ellington, and Miles Davis. Jazz influenced many subsequent musical styles.",
+    "metadata": {"category": "music", "source": "wikipedia", "tags": ["music", "jazz", "culture"]}
+  },
+  {
+    "title": "International Relations",
+    "body": "International relations studies interactions between countries, international organizations, and non-state actors. Theories include realism, liberalism, and constructivism. Key topics include diplomacy, war, trade, and global governance. The field addresses issues from nuclear proliferation to climate cooperation.",
+    "metadata": {"category": "politics", "source": "wikipedia", "tags": ["politics", "global", "diplomacy"]}
+  },
+  {
+    "title": "Compiler Design",
+    "body": "Compilers translate high-level programming languages into machine code. The compilation process includes lexical analysis, parsing, semantic analysis, optimization, and code generation. Understanding compilers is essential for language design and performance optimization.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["programming", "compilers", "languages"]}
+  },
+  {
+    "title": "Human Memory",
+    "body": "Human memory involves encoding, storing, and retrieving information. Types include sensory, short-term (working), and long-term memory. Long-term memory divides into explicit (facts, events) and implicit (skills, habits). Memory research informs education, therapy, and AI design.",
+    "metadata": {"category": "psychology", "source": "wikipedia", "tags": ["psychology", "brain", "cognition"]}
+  },
+  {
+    "title": "Sustainable Agriculture",
+    "body": "Sustainable agriculture aims to meet food needs while preserving environmental health and social equity. Practices include crop rotation, organic farming, integrated pest management, and agroforestry. It addresses challenges of feeding growing populations while reducing agricultural environmental impact.",
+    "metadata": {"category": "agriculture", "source": "wikipedia", "tags": ["farming", "environment", "sustainability"]}
+  },
+  {
+    "title": "Statistical Learning",
+    "body": "Statistical learning uses statistical methods to extract patterns from data. It includes supervised learning (regression, classification), unsupervised learning (clustering), and model selection. The field bridges statistics and machine learning, emphasizing interpretability and theoretical foundations.",
+    "metadata": {"category": "statistics", "source": "wikipedia", "tags": ["statistics", "ML", "data"]}
+  },
+  {
+    "title": "Middle Ages",
+    "body": "The Middle Ages (5th-15th century) spanned from the fall of the Roman Empire to the Renaissance. Medieval Europe featured feudalism, the Catholic Church's dominance, and the Crusades. Despite being called the 'Dark Ages,' significant cultural and technological advances occurred.",
+    "metadata": {"category": "history", "source": "wikipedia", "tags": ["history", "medieval", "Europe"]}
+  },
+  {
+    "title": "Optics",
+    "body": "Optics is the branch of physics studying light behavior and properties. It includes reflection, refraction, diffraction, and polarization. Applications range from eyeglasses and microscopes to fiber optics and lasers. Modern optics encompasses both wave and particle theories of light.",
+    "metadata": {"category": "physics", "source": "wikipedia", "tags": ["physics", "light", "optics"]}
+  },
+  {
+    "title": "Entrepreneurship",
+    "body": "Entrepreneurship involves creating and managing businesses to generate value and profit. It requires identifying opportunities, taking risks, and innovating. Successful entrepreneurs combine vision, resilience, and business acumen. The startup ecosystem includes venture capital, incubators, and accelerators.",
+    "metadata": {"category": "business", "source": "wikipedia", "tags": ["business", "startups", "innovation"]}
+  },
+  {
+    "title": "Molecular Biology",
+    "body": "Molecular biology studies biological activities at the molecular level, focusing on DNA, RNA, and proteins. Key processes include replication, transcription, and translation. Techniques like PCR, gene sequencing, and CRISPR have revolutionized research and medicine.",
+    "metadata": {"category": "biology", "source": "wikipedia", "tags": ["biology", "DNA", "genetics"]}
+  },
+  {
+    "title": "Ethics",
+    "body": "Ethics is the branch of philosophy concerning right and wrong conduct. Major theories include consequentialism (outcomes matter), deontology (duties and rules), and virtue ethics (character). Applied ethics addresses practical issues in medicine, business, technology, and environment.",
+    "metadata": {"category": "philosophy", "source": "wikipedia", "tags": ["philosophy", "ethics", "morality"]}
+  },
+  {
+    "title": "Operating Systems",
+    "body": "Operating systems manage computer hardware and software resources. Key functions include process management, memory management, file systems, and I/O handling. Major OS families include Unix/Linux, Windows, and macOS. Concepts include kernels, schedulers, and system calls.",
+    "metadata": {"category": "computer_science", "source": "wikipedia", "tags": ["programming", "OS", "systems"]}
+  },
+  {
+    "title": "Modern Architecture",
+    "body": "Modern architecture emerged in the early 20th century, rejecting ornamentation for functionalism. Key figures include Le Corbusier, Frank Lloyd Wright, and Ludwig Mies van der Rohe. Principles include 'form follows function,' open floor plans, and use of new materials like steel and glass.",
+    "metadata": {"category": "architecture", "source": "wikipedia", "tags": ["architecture", "design", "art"]}
+  },
+  {
+    "title": "Atmospheric Science",
+    "body": "Atmospheric science studies Earth's atmosphere, including weather, climate, and air quality. It encompasses meteorology (weather), climatology (long-term patterns), and atmospheric chemistry. Research uses satellites, weather stations, and computer models to understand and predict atmospheric behavior.",
+    "metadata": {"category": "earth_science", "source": "wikipedia", "tags": ["weather", "climate", "science"]}
+  },
+  {
+    "title": "Behavioral Economics",
+    "body": "Behavioral economics combines psychology and economics to understand decision-making. It shows humans often act irrationally due to cognitive biases, heuristics, and social factors. Key figures include Daniel Kahneman and Richard Thaler. Applications include policy nudges and financial product design.",
+    "metadata": {"category": "economics", "source": "wikipedia", "tags": ["economics", "psychology", "behavior"]}
+  },
+  {
+    "title": "Container Technology",
+    "body": "Container technology packages applications with their dependencies for consistent deployment across environments. Docker popularized containerization, while Kubernetes orchestrates container clusters. Benefits include portability, efficiency, and microservices architecture support.",
+    "metadata": {"category": "technology", "source": "wikipedia", "tags": ["docker", "kubernetes", "devops"]}
+  }
+]

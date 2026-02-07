@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Environment files (never commit real credentials)
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker volumes (local data)
+postgres_data/
+prometheus_data/
+grafana_data/
+
+# Test/eval outputs
+docs/eval_results.json
+
+# Model cache (large files)
+.cache/
+*.pt
+*.bin
+
+# Kubernetes secrets
+*-secret.yaml
+kubeconfig
